@@ -1,0 +1,1 @@
+click==8.1.7\npydantic==2.5.0\npydantic-settings==2.1.0\nrequests==2.31.0\npywin32==305\ncryptography==41.0.7\npyyaml==6.0.1\npsutil==5.9.6
